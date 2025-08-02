@@ -1,0 +1,106 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:Arial, sans-serif;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 480px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 32px 24px;
+}
+
+h1 {
+    margin-bottom: 16px;
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+.color-buttons {
+    display: flex;
+    gap: 16px;
+    margin: 24px 0 16px 0;
+}
+
+.color-btn {
+    cursor: pointer;
+    padding: 10px 28px;
+    border-radius: 100px;
+    color: #006aff;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: background 0.2s, border 0.2s, color 0.2s;
+}
+.color-btn.active,
+.color-btn:hover {
+    background: #005bb5;
+    color: #000000;
+    border-color: #005bb5;
+    background-color:#005bb5
+}
+
+.mac-book {
+    text-align: center;
+    margin: 32px 0 24px 0;
+}
+.mac-img {
+    width: 220px;
+    margin-bottom: 12px;
+}
+.mac-color {
+    color: var(--corp);
+    font-size: 1.1rem;
+    margin-bottom: 4px;
+}
+.mac-price {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--accent);
+}
+
+.ssd-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 24px;
+}
+.ssd-btn {
+    cursor: pointer;
+    padding: 12px 0;
+    border-radius: 8px;
+    color: #3700ff;
+    transition: background 0.2s, border 0.2s, color 0.2s;
+}
+.ssd-btn.active,
+.ssd-btn:hover {
+    background: #ffffff;
+    color: #000000;
+    border-color: #005bb5;
+}
+
+.mac-book-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.mac-book-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.mac-info-row {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+}
+
